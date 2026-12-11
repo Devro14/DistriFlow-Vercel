@@ -107,18 +107,18 @@
     // Data anggota. Foto opsional: simpan file di img/anggota/, lalu isi photo: "img/anggota/<nama-file>.jpg".
     // Jika photo kosong, yang tampil adalah inisial nama.
     const MEMBERS = [
-      { name: "Wulan Agustin", nim: "103012430047", role: "UI/UX Designer", color: "#1D4ED7", photo: "",
-        desc: "Merancang wireframe high-fidelity dan design system DistriFlow di Figma: warna, tipografi, serta komponen halaman.",
-        tags: ["Figma", "Wireframe", "Design System"] },
+      { name: "Wulan Agustin", nim: "103012430047", role: "Cloud Architect", color: "#1D4ED7", photo: "",
+        desc: "Merancang arsitektur usulan three-tier multi-AZ dengan load balancer dan auto scaling untuk skala produksi.",
+        tags: ["Arsitektur", "Load Balancer", "Auto Scaling"] },
       { name: "Alisha Kirana Anindya", nim: "103012400231", role: "System Analyst", color: "#157F3B", photo: "",
         desc: "Menganalisis kebutuhan dan masalah arsitektur sistem, serta menyusun dokumentasi pengelolaan resource cloud.",
         tags: ["Analisis Sistem", "Dokumentasi", "Cloud"] },
       { name: "Devrosan", nim: "103012430024", role: "Full-stack Developer", color: "#A15C00", photo: "",
         desc: "Membangun front-end dan REST API Express, lalu men-deploy aplikasi ke AWS EC2 (IaaS) dan Vercel (PaaS).",
         tags: ["Node.js", "Express", "Vercel", "AWS EC2"] },
-      { name: "Zuriel Egan Souisa", nim: "103012400138", role: "Cloud Architect", color: "#7A3CC7", photo: "",
-        desc: "Merancang arsitektur usulan three-tier multi-AZ dengan load balancer dan auto scaling untuk skala produksi.",
-        tags: ["Arsitektur", "Load Balancer", "Auto Scaling"] },
+      { name: "Zuriel Egan Souisa", nim: "103012400138", role: "UI/UX Designer", color: "#7A3CC7", photo: "",
+        desc: "Merancang wireframe high-fidelity dan design system DistriFlow di Figma: warna, tipografi, serta komponen halaman.",
+        tags: ["Figma", "Wireframe", "Design System"] },
     ];
     $("#members").innerHTML = MEMBERS.map((m) => `
       <article class="member">
