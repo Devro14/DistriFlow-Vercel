@@ -1,0 +1,13 @@
+{
+  "name": "distriflow-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DistriFlow Lite di Vercel (PaaS): front-end statis + REST API Express sebagai Vercel Function",
+  "scripts": {
+    "start": "node backend/src/server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
