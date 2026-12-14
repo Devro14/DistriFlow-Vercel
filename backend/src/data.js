@@ -14,7 +14,7 @@ const soNo = (date, seq) => `SO-${date.replace(/-/g, "")}-${String(seq).padStart
 
 const users = [
   { id: 1, name: "Devrosan", username: "admin", password: hashPassword("admin123"), role: "ADMIN", is_active: true },
-  { id: 2, name: "Raihan Haryo", username: "sales1", password: hashPassword("sales123"), role: "SALES", is_active: true },
+  { id: 2, name: "Alisha Kirana Anindya", username: "sales1", password: hashPassword("sales123"), role: "SALES", is_active: true },
   { id: 3, name: "Zuriel Egan", username: "kasir1", password: hashPassword("kasir123"), role: "KASIR", is_active: true },
   { id: 4, name: "Wulan Agustin", username: "gudang1", password: hashPassword("gudang123"), role: "GUDANG", is_active: true },
 ].map((u) => ({ ...u, failed_attempts: 0, locked_until: 0, token_version: 0 })); // data penguncian login & sesi
